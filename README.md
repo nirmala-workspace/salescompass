@@ -1,3 +1,8 @@
+## Live demo
+https://YOUR-PRODUCTION-URL.vercel.app
+Demo login: password `sales@123` (retail pricing view)
+
+
 # SalesCompass AI
 
 An AI product-catalogue assistant for sales teams. Reps ask about specs, pricing, stock and comparisons and get instant answers, with follow-up questions remembered within a session.
