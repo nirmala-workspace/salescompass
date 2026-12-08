@@ -1,5 +1,4 @@
 ## Live demo
-https://YOUR-PRODUCTION-URL.vercel.app
 Demo login: password `sales@123` (retail pricing view)
 
 
